@@ -51,9 +51,5 @@ public class NoteRepositoryTest {
 
         assertThrows(DuplicateNoteTitleException.class,
                 () -> noteService.createNote(request));
-
-
     }
-
-
 }
